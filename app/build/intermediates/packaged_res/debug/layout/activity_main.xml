@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="@color/background">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="32dp" android:gravity="center_vertical">
+        <TextView style="@style/PanelNote" android:text="@string/launcher_label" android:textColor="@color/accent" android:letterSpacing=".18" />
+        <TextView style="@style/PanelText" android:text="@string/brand_name" android:textSize="42sp" android:fontFamily="sans-serif-medium" android:letterSpacing=".06" android:layout_marginTop="12dp" />
+        <TextView style="@style/PanelText" android:text="@string/launcher_description" android:textSize="18sp" android:textColor="@color/text_secondary" android:lineSpacingExtra="5dp" android:layout_marginTop="12dp" android:layout_marginBottom="36dp" />
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/border" android:layout_marginBottom="24dp" />
+        <TextView style="@style/PanelText" android:text="@string/launcher_features" android:lineSpacingExtra="12dp" android:layout_marginBottom="32dp" />
+        <Button style="@style/PanelPrimary" android:id="@+id/btnStart" android:text="@string/open_menu" />
+        <TextView style="@style/PanelNote" android:text="@string/launcher_status" android:id="@+id/txtLaunchStatus" android:layout_marginTop="16dp" android:accessibilityLiveRegion="polite" />
+    </LinearLayout>
+</ScrollView>

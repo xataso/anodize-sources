@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="0dp">
+    <ImageButton android:id="@+id/btnMenuBubble" android:layout_width="48dp" android:layout_height="48dp" android:padding="10dp" android:src="@drawable/ic_menu_mark" android:background="@drawable/control_background" android:contentDescription="@string/menu_open_hint" android:scaleType="fitCenter" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:id="@+id/panelHeader" android:visibility="gone">
+        <TextView style="@style/PanelText" android:text="@string/title_open" android:id="@+id/txtTitle" android:layout_width="0dp" android:layout_weight="1" android:layout_height="40dp" android:gravity="center_vertical" android:fontFamily="sans-serif-medium" android:textSize="14sp" android:letterSpacing=".04" android:contentDescription="@string/menu_drag_hint" android:focusable="true" android:clickable="true" />
+        <Button style="@style/PanelButton" android:id="@+id/btnCloseOverlay" android:layout_width="40dp" android:text="@string/close_symbol" android:textSize="20sp" android:contentDescription="@string/close" android:minHeight="40dp" android:paddingTop="0dp" android:paddingBottom="0dp" android:layout_height="40dp" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/panelBody" android:visibility="gone">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+            <Button style="@style/PanelButton" android:id="@+id/tabSkins" android:text="@string/tab_skins" android:layout_width="0dp" android:layout_weight="1" android:layout_marginStart="0dp" android:paddingStart="4dp" android:paddingEnd="4dp" android:minHeight="36dp" android:paddingTop="0dp" android:paddingBottom="0dp" android:textSize="12sp" android:layout_height="36dp" />
+            <Button style="@style/PanelButton" android:id="@+id/tabVisuals" android:text="@string/tab_visuals" android:layout_width="0dp" android:layout_weight="1" android:layout_marginStart="6dp" android:paddingStart="4dp" android:paddingEnd="4dp" android:minHeight="36dp" android:paddingTop="0dp" android:paddingBottom="0dp" android:textSize="12sp" android:layout_height="36dp" />
+            <Button style="@style/PanelButton" android:id="@+id/tabAim" android:text="@string/tab_aim" android:layout_width="0dp" android:layout_weight="1" android:layout_marginStart="6dp" android:paddingStart="4dp" android:paddingEnd="4dp" android:minHeight="36dp" android:paddingTop="0dp" android:paddingBottom="0dp" android:textSize="12sp" android:layout_height="36dp" />
+            <Button style="@style/PanelButton" android:id="@+id/tabCamera" android:text="@string/tab_camera" android:layout_width="0dp" android:layout_weight="1" android:layout_marginStart="6dp" android:paddingStart="4dp" android:paddingEnd="4dp" android:minHeight="36dp" android:paddingTop="0dp" android:paddingBottom="0dp" android:textSize="12sp" android:layout_height="36dp" />
+        </LinearLayout>
+        <ScrollView android:id="@+id/panelScroll" android:layout_width="match_parent" android:layout_height="220dp" android:fillViewport="true" android:clipToPadding="false" android:scrollbars="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/pageSkins">
+                    <TextView style="@style/PanelHeading" android:text="@string/skins_title" android:textSize="16sp" />
+                    <TextView style="@style/PanelNote" android:text="@string/skins_hint" android:layout_marginBottom="6dp" />
+                    <TextView style="@style/PanelNote" android:text="@string/source_skin" android:layout_marginTop="8dp" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <Spinner style="@style/PanelSpinner" android:id="@+id/spinnerFromWeapon" android:contentDescription="@string/source_skin" android:spinnerMode="dropdown" android:minHeight="40dp" android:layout_height="40dp" android:layout_width="0dp" android:layout_weight="1" />
+                        <Spinner style="@style/PanelSpinner" android:id="@+id/spinnerFrom" android:contentDescription="@string/source_skin" android:spinnerMode="dropdown" android:minHeight="40dp" android:layout_height="40dp" android:layout_width="0dp" android:layout_weight="1.4" />
+                    </LinearLayout>
+                    <TextView style="@style/PanelNote" android:text="@string/target_skin" android:layout_marginTop="8dp" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                        <Spinner style="@style/PanelSpinner" android:id="@+id/spinnerWeapon" android:contentDescription="@string/target_skin" android:spinnerMode="dropdown" android:minHeight="40dp" android:layout_height="40dp" android:layout_width="0dp" android:layout_weight="1" />
+                        <Spinner style="@style/PanelSpinner" android:id="@+id/spinnerSkin" android:contentDescription="@string/target_skin" android:spinnerMode="dropdown" android:minHeight="40dp" android:layout_height="40dp" android:layout_width="0dp" android:layout_weight="1.4" />
+                    </LinearLayout>
+                    <EditText style="@style/PanelText" android:id="@+id/editSearch" android:layout_height="40dp" android:hint="@string/search_hint" android:textColorHint="@color/text_secondary" android:backgroundTint="@color/accent" android:singleLine="true" android:inputType="text" android:imeOptions="actionSearch" android:importantForAutofill="no" />
+                    <Button style="@style/PanelPrimary" android:id="@+id/btnApplyOverlay" android:text="@string/apply" android:layout_marginTop="6dp" android:minHeight="40dp" android:paddingTop="0dp" android:paddingBottom="0dp" android:textSize="12sp" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+                        <Button style="@style/PanelButton" android:id="@+id/btnCfgAdd" android:text="@string/cfg_add" android:layout_width="0dp" android:layout_weight="1" android:minHeight="40dp" android:paddingTop="0dp" android:paddingBottom="0dp" android:textSize="12sp" />
+                        <Button style="@style/PanelButton" android:id="@+id/btnCfgRun" android:text="@string/cfg_run" android:layout_width="0dp" android:layout_weight="1" android:layout_marginStart="6dp" android:minHeight="40dp" android:paddingTop="0dp" android:paddingBottom="0dp" android:textSize="12sp" />
+                        <Button style="@style/PanelButton" android:id="@+id/btnCfgDel" android:text="@string/cfg_del" android:layout_width="40dp" android:layout_marginStart="6dp" android:contentDescription="@string/cfg_delete_hint" android:minHeight="40dp" android:paddingTop="0dp" android:paddingBottom="0dp" android:textSize="12sp" />
+                    </LinearLayout>
+                    <CheckBox style="@style/PanelCheck" android:id="@+id/checkStrict" android:text="@string/strict_pattern" android:checked="true" android:layout_marginTop="8dp" android:minHeight="40dp" android:textSize="13sp" />
+                    <CheckBox style="@style/PanelCheck" android:id="@+id/checkOwned" android:text="@string/only_owned" android:minHeight="40dp" android:textSize="13sp" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/pageVisuals" android:visibility="gone">
+                    <TextView style="@style/PanelHeading" android:text="@string/visuals_title" android:textSize="16sp" />
+                    <TextView style="@style/PanelNote" android:text="@string/visuals_hint" android:layout_marginBottom="6dp" />
+                    <CheckBox style="@style/PanelCheck" android:id="@+id/checkEspBoxes" android:text="@string/esp_boxes" android:minHeight="40dp" android:textSize="13sp" />
+                    <TextView style="@style/PanelNote" android:text="@string/boxes_hint" android:paddingStart="8dp" android:layout_marginBottom="6dp" android:paddingEnd="8dp" />
+                    <CheckBox style="@style/PanelCheck" android:id="@+id/checkEspSkeleton" android:text="@string/esp_skeleton" android:minHeight="40dp" android:textSize="13sp" />
+                    <TextView style="@style/PanelNote" android:text="@string/skeleton_hint" android:paddingStart="8dp" android:layout_marginBottom="6dp" android:paddingEnd="8dp" />
+                    <CheckBox style="@style/PanelCheck" android:id="@+id/checkEspChams" android:text="@string/esp_chams" android:minHeight="40dp" android:textSize="13sp" />
+                    <TextView style="@style/PanelNote" android:text="@string/chams_hint" android:paddingStart="8dp" android:layout_marginBottom="6dp" android:paddingEnd="8dp" />
+                    <CheckBox style="@style/PanelCheck" android:id="@+id/checkEspTracers" android:text="@string/esp_tracers" android:minHeight="40dp" android:textSize="13sp" />
+                    <TextView style="@style/PanelNote" android:text="@string/tracers_hint" android:paddingStart="8dp" android:layout_marginBottom="6dp" android:paddingEnd="8dp" />
+                    <CheckBox style="@style/PanelCheck" android:id="@+id/checkEspSteps" android:text="@string/esp_steps" android:minHeight="40dp" android:textSize="13sp" />
+                    <TextView style="@style/PanelNote" android:text="@string/steps_hint" android:paddingStart="8dp" android:layout_marginBottom="6dp" android:paddingEnd="8dp" />
+                    <Button style="@style/PanelButton" android:id="@+id/btnGfx" android:text="@string/gfx" android:layout_marginTop="6dp" android:minHeight="40dp" android:paddingTop="0dp" android:paddingBottom="0dp" android:textSize="12sp" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/pageAim" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                    <TextView style="@style/PanelHeading" android:text="@string/aim_title" android:textSize="16sp" />
+                    <CheckBox style="@style/PanelCheck" android:id="@+id/checkAim" android:text="@string/aim_enable" android:minHeight="48dp" android:textSize="13sp" />
+                    <TextView style="@style/PanelNote" android:text="@string/aim_hint" android:layout_marginBottom="8dp" />
+                    <TextView style="@style/PanelText" android:text="@string/aim_bone" android:labelFor="@id/spinnerAimBone" />
+                    <Spinner style="@style/PanelSpinner" android:id="@+id/spinnerAimBone" android:contentDescription="@string/aim_bone" />
+                    <CheckBox style="@style/PanelCheck" android:id="@+id/checkAimRandom" android:text="@string/aim_random" />
+                    <TextView style="@style/PanelNote" android:text="@string/aim_random_hint" android:layout_marginBottom="8dp" />
+                    <TextView style="@style/PanelText" android:id="@+id/txtAimRadius" android:labelFor="@id/seekAimRadius" />
+                    <SeekBar android:id="@+id/seekAimRadius" android:layout_width="match_parent" android:layout_height="48dp" android:max="7" android:progress="2" android:thumbTint="@color/accent" android:progressTint="@color/accent" android:contentDescription="@string/aim_radius" />
+                    <TextView style="@style/PanelText" android:id="@+id/txtAimSmooth" android:labelFor="@id/seekAimSmooth" />
+                    <SeekBar android:id="@+id/seekAimSmooth" android:layout_width="match_parent" android:layout_height="48dp" android:max="50" android:progress="16" android:thumbTint="@color/accent" android:progressTint="@color/accent" android:contentDescription="@string/aim_smooth" />
+                    <TextView style="@style/PanelNote" android:text="@string/aim_smooth_hint" />
+                    <CheckBox style="@style/PanelCheck" android:id="@+id/checkSpray" android:text="@string/spray_enable" android:layout_marginTop="8dp" />
+                    <TextView style="@style/PanelText" android:id="@+id/txtSprayStrength" android:labelFor="@id/seekSprayStrength" />
+                    <SeekBar android:id="@+id/seekSprayStrength" android:layout_width="match_parent" android:layout_height="48dp" android:max="100" android:progress="70" android:thumbTint="@color/accent" android:progressTint="@color/accent" android:contentDescription="@string/spray_strength" />
+                    <TextView style="@style/PanelNote" android:text="@string/spray_hint" />
+                </LinearLayout>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:id="@+id/pageCamera" android:visibility="gone">
+                    <TextView style="@style/PanelHeading" android:text="@string/camera_title" android:textSize="16sp" />
+                    <TextView style="@style/PanelNote" android:text="@string/vm_hint" android:layout_marginBottom="6dp" />
+                    <CheckBox style="@style/PanelCheck" android:id="@+id/checkAllowInjection" android:text="@string/allow_fov_injection" android:checked="false" android:minHeight="40dp" android:textSize="13sp" />
+                    <TextView style="@style/PanelText" android:id="@+id/txtVmFov" android:textColor="@color/accent" android:fontFamily="sans-serif-medium" />
+                    <SeekBar android:id="@+id/seekVmFov" android:layout_width="match_parent" android:layout_height="40dp" android:max="80" android:progress="30" android:thumbTint="@color/accent" android:progressTint="@color/accent" android:contentDescription="@string/fov_control" />
+                    <TextView style="@style/PanelText" android:id="@+id/txtVmX" android:labelFor="@id/seekVmX" />
+                    <SeekBar android:id="@+id/seekVmX" android:layout_width="match_parent" android:layout_height="48dp" android:max="100" android:progress="50" android:thumbTint="@color/accent" android:progressTint="@color/accent" android:contentDescription="@string/vm_x_control" />
+                    <TextView style="@style/PanelText" android:id="@+id/txtVmY" android:labelFor="@id/seekVmY" />
+                    <SeekBar android:id="@+id/seekVmY" android:layout_width="match_parent" android:layout_height="48dp" android:max="100" android:progress="50" android:thumbTint="@color/accent" android:progressTint="@color/accent" android:contentDescription="@string/vm_y_control" />
+                    <TextView style="@style/PanelText" android:id="@+id/txtVmZ" android:labelFor="@id/seekVmZ" />
+                    <SeekBar android:id="@+id/seekVmZ" android:layout_width="match_parent" android:layout_height="48dp" android:max="100" android:progress="50" android:thumbTint="@color/accent" android:progressTint="@color/accent" android:contentDescription="@string/vm_z_control" />
+                    <TextView style="@style/PanelText" android:text="@string/vm_cam_auto" android:id="@+id/txtVmCam" android:layout_marginTop="8dp" />
+                    <SeekBar android:id="@+id/seekVmCam" android:layout_width="match_parent" android:layout_height="40dp" android:max="16" android:progress="0" android:thumbTint="@color/accent" android:progressTint="@color/accent" android:contentDescription="@string/camera_control" />
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="8dp">
+                        <Button style="@style/PanelPrimary" android:id="@+id/btnVmOn" android:text="@string/vm_on" android:layout_width="0dp" android:layout_weight="1.4" android:minHeight="40dp" android:paddingTop="0dp" android:paddingBottom="0dp" android:textSize="12sp" />
+                        <Button style="@style/PanelButton" android:id="@+id/btnVmOff" android:text="@string/vm_off" android:layout_width="0dp" android:layout_weight="1" android:layout_marginStart="8dp" android:minHeight="40dp" android:paddingTop="0dp" android:paddingBottom="0dp" android:textSize="12sp" />
+                    </LinearLayout>
+                    <TextView style="@style/PanelNote" android:text="@string/vm_safe_hint" android:layout_marginTop="6dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/border" android:layout_marginTop="6dp" />
+        <TextView style="@style/PanelNote" android:text="@string/status_label" android:layout_marginTop="8dp" />
+        <ScrollView android:id="@+id/statusScroll" android:layout_width="match_parent" android:layout_height="38dp" android:scrollbars="vertical">
+            <TextView style="@style/PanelNote" android:text="@string/status_idle" android:id="@+id/txtStatus" android:accessibilityLiveRegion="polite" />
+        </ScrollView>
+    </LinearLayout>
+</LinearLayout>

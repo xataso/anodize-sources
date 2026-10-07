@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Buttons/tabs: light text on the glass chip, dark text once selected or
+     pressed (the fill turns accent, which is light — so text must go dark). -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true" android:color="@color/background" />
+    <item android:state_pressed="true" android:color="@color/background" />
+    <item android:color="@color/text_primary" />
+</selector>

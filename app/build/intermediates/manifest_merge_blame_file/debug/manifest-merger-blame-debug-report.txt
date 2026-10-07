@@ -1,0 +1,116 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.theone.galdachanger"
+4    android:versionCode="15"
+5    android:versionName="anodizedlc v15" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+11-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:4:5-78
+11-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:4:22-75
+12    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+12-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:5:5-77
+12-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:5:22-74
+13    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+13-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:6:5-89
+13-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:6:22-86
+14    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+14-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:7:5-77
+14-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:7:22-74
+15
+16    <permission
+16-->[androidx.core:core:1.9.0] C:\Users\maxam\.gradle\caches\8.11.1\transforms\64ae6210e23a9f17fd4b8c18f641204c\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+17        android:name="com.theone.galdachanger.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+17-->[androidx.core:core:1.9.0] C:\Users\maxam\.gradle\caches\8.11.1\transforms\64ae6210e23a9f17fd4b8c18f641204c\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+18        android:protectionLevel="signature" />
+18-->[androidx.core:core:1.9.0] C:\Users\maxam\.gradle\caches\8.11.1\transforms\64ae6210e23a9f17fd4b8c18f641204c\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+19
+20    <uses-permission android:name="com.theone.galdachanger.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+20-->[androidx.core:core:1.9.0] C:\Users\maxam\.gradle\caches\8.11.1\transforms\64ae6210e23a9f17fd4b8c18f641204c\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+20-->[androidx.core:core:1.9.0] C:\Users\maxam\.gradle\caches\8.11.1\transforms\64ae6210e23a9f17fd4b8c18f641204c\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+21
+22    <application
+22-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:9:5-38:19
+23        android:allowBackup="true"
+23-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:10:9-35
+24        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+24-->[androidx.core:core:1.9.0] C:\Users\maxam\.gradle\caches\8.11.1\transforms\64ae6210e23a9f17fd4b8c18f641204c\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+25        android:debuggable="true"
+26        android:extractNativeLibs="true"
+27        android:icon="@drawable/ic_anodize"
+27-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:12:9-44
+28        android:label="@string/app_name"
+28-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:11:9-41
+29        android:supportsRtl="true"
+29-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:13:9-35
+30        android:theme="@style/Theme.GaldaChanger" >
+30-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:14:9-50
+31
+32        <!--
+33             Android 14 throws MissingForegroundServiceTypeException at
+34             startForeground() unless the type is declared here, and specialUse
+35             additionally wants the subtype property spelled out.
+36        -->
+37        <service
+37-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:19:9-27:19
+38            android:name="com.theone.galdachanger.services.OverlayService"
+38-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:20:13-52
+39            android:enabled="true"
+39-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:21:13-35
+40            android:exported="false"
+40-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:22:13-37
+41            android:foregroundServiceType="specialUse" >
+41-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:23:13-55
+42            <property
+42-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:24:13-26:99
+43                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+43-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:25:17-76
+44                android:value="Rewrites weapon skin IDs in another process while the game runs" />
+44-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:26:17-96
+45        </service>
+46
+47        <activity
+47-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:29:9-36:20
+48            android:name="com.theone.galdachanger.MainActivity"
+48-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:30:13-41
+49            android:exported="true" >
+49-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:31:13-36
+50            <intent-filter>
+50-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:32:13-35:29
+51                <action android:name="android.intent.action.MAIN" />
+51-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:33:17-69
+51-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:33:25-66
+52
+53                <category android:name="android.intent.category.LAUNCHER" />
+53-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:34:17-77
+53-->C:\my projects\anodize\app\src\main\AndroidManifest.xml:34:27-74
+54            </intent-filter>
+55        </activity>
+56
+57        <provider
+57-->[androidx.emoji2:emoji2:1.2.0] C:\Users\maxam\.gradle\caches\8.11.1\transforms\3b13c6128c9832a77dda0487ec1fcdfd\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+58            android:name="androidx.startup.InitializationProvider"
+58-->[androidx.emoji2:emoji2:1.2.0] C:\Users\maxam\.gradle\caches\8.11.1\transforms\3b13c6128c9832a77dda0487ec1fcdfd\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+59            android:authorities="com.theone.galdachanger.androidx-startup"
+59-->[androidx.emoji2:emoji2:1.2.0] C:\Users\maxam\.gradle\caches\8.11.1\transforms\3b13c6128c9832a77dda0487ec1fcdfd\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+60            android:exported="false" >
+60-->[androidx.emoji2:emoji2:1.2.0] C:\Users\maxam\.gradle\caches\8.11.1\transforms\3b13c6128c9832a77dda0487ec1fcdfd\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+61            <meta-data
+61-->[androidx.emoji2:emoji2:1.2.0] C:\Users\maxam\.gradle\caches\8.11.1\transforms\3b13c6128c9832a77dda0487ec1fcdfd\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+62                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+62-->[androidx.emoji2:emoji2:1.2.0] C:\Users\maxam\.gradle\caches\8.11.1\transforms\3b13c6128c9832a77dda0487ec1fcdfd\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+63                android:value="androidx.startup" />
+63-->[androidx.emoji2:emoji2:1.2.0] C:\Users\maxam\.gradle\caches\8.11.1\transforms\3b13c6128c9832a77dda0487ec1fcdfd\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+64            <meta-data
+64-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\maxam\.gradle\caches\8.11.1\transforms\b2160b22b1eeda2811a8ec44def1fcc0\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+65                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+65-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\maxam\.gradle\caches\8.11.1\transforms\b2160b22b1eeda2811a8ec44def1fcc0\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+66                android:value="androidx.startup" />
+66-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\maxam\.gradle\caches\8.11.1\transforms\b2160b22b1eeda2811a8ec44def1fcc0\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+67        </provider>
+68    </application>
+69
+70</manifest>

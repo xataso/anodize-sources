@@ -1,0 +1,70 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.theone.galdachanger'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.theone.galdachanger"
+        minSdk 24
+        targetSdk 34
+        versionCode 15
+        versionName "anodizedlc v15"
+
+        externalNativeBuild {
+            cmake {
+                cppFlags ""
+                // c++_static, because the engine is exec'd from a root shell
+                // with no LD_LIBRARY_PATH - it would never find libc++_shared.
+                arguments "-DANDROID_STL=c++_static"
+            }
+        }
+        ndk {
+            // arm64 only. Every phone this runs on is arm64, and a second ABI is a
+            // second engine binary in the APK plus one more thing for the tester to
+            // pick wrong when he installs it.
+            abiFilters 'arm64-v8a'
+        }
+    }
+
+    packaging {
+        jniLibs {
+            // The engine is an executable, so it has to exist as a real file in
+            // nativeLibraryDir rather than staying compressed inside the APK.
+            useLegacyPackaging = true
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            // Sign release with the debug key: no real release key exists, and this
+            // keeps the signature identical to the debug build so `install -r`
+            // upgrades in place instead of forcing an uninstall on the tester.
+            signingConfig signingConfigs.debug
+        }
+    }
+    externalNativeBuild {
+        cmake {
+            path "src/main/cpp/CMakeLists.txt"
+            version "3.22.1"
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.9.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

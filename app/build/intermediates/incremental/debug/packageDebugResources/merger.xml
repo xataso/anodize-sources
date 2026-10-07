@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\my projects\anodize\app\src\main\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\my projects\anodize\app\src\main\res"><file name="control_text" path="C:\my projects\anodize\app\src\main\res\color\control_text.xml" qualifiers="" type="color"/><file name="toggle_tint" path="C:\my projects\anodize\app\src\main\res\color\toggle_tint.xml" qualifiers="" type="color"/><file name="control_background" path="C:\my projects\anodize\app\src\main\res\drawable\control_background.xml" qualifiers="" type="drawable"/><file name="ic_anodize" path="C:\my projects\anodize\app\src\main\res\drawable\ic_anodize.xml" qualifiers="" type="drawable"/><file name="ic_menu_mark" path="C:\my projects\anodize\app\src\main\res\drawable\ic_menu_mark.xml" qualifiers="" type="drawable"/><file name="panel_background" path="C:\my projects\anodize\app\src\main\res\drawable\panel_background.xml" qualifiers="" type="drawable"/><file name="activity_main" path="C:\my projects\anodize\app\src\main\res\layout\activity_main.xml" qualifiers="" type="layout"/><file name="overlay_menu" path="C:\my projects\anodize\app\src\main\res\layout\overlay_menu.xml" qualifiers="" type="layout"/><file name="spinner_item" path="C:\my projects\anodize\app\src\main\res\layout\spinner_item.xml" qualifiers="" type="layout"/><file path="C:\my projects\anodize\app\src\main\res\values\colors.xml" qualifiers=""><color name="background">#0B0E10</color><color name="surface">#161B1F</color><color name="surface_raised">#232B30</color><color name="border">#26FFFFFF</color><color name="accent">#A6E4CC</color><color name="text_primary">#F5F8F7</color><color name="text_secondary">#9AA7AD</color><color name="ripple_accent">#40A6E4CC</color><color name="panel_top">#F22B353B</color><color name="edge_light">#33FFFFFF</color><color name="panel_bottom">#F2161B1F</color><color name="control_fill">#1FFFFFFF</color></file><file path="C:\my projects\anodize\app\src\main\res\values\strings.xml" qualifiers=""><string name="app_name">AnodizeDLC</string><string name="title_open">ANODIZE  −</string><string name="title_closed">ANODIZE  +</string><string name="notif_text">меню поверх игры</string><string name="notif_channel">Движок скинов</string><string name="apply">Сменить скин</string><string name="stop">СТОП</string><string name="close">Закрыть меню</string><string name="strict_pattern">Точный поиск</string><string name="status_idle">Выбери свой скин и скин для замены.</string><string name="search_hint">поиск скина по названию</string><string name="equip_hint">открой лоадаут в игре и надень скин — его видишь только ты</string><string name="cfg_add">+ В набор</string><string name="cfg_run">Набор</string><string name="cfg_del">−1</string><string name="only_owned">Только проверенные скины</string><string name="esp_boxes">Боксы</string><string name="esp_skeleton">Скелеты</string><string name="esp_chams">Чамсы</string><string name="gfx">Экспорт карт</string><string name="vm_fov">FOV оружия · %1$d°</string><string name="vm_x">X · вправо/влево · %1$+d см</string><string name="vm_y">Y · вверх/вниз · %1$+d см</string><string name="vm_z">Z · вперёд/назад · %1$+d см</string><string name="vm_x_control">Положение рук по горизонтали</string><string name="vm_y_control">Положение рук по вертикали</string><string name="vm_z_control">Расстояние до рук</string><string name="vm_cam_auto">Камера: авто</string><string name="vm_cam">Камера: %1$d</string><string name="vm_on">Применить FOV</string><string name="allow_fov_injection">Разрешить инъекцию FOV</string><string name="vm_off">Сбросить</string><string name="vm_hint">Чем больше FOV, тем меньше оружие на экране. Эта функция требует инъекции в игру.</string><string name="menu_drag_hint">Перетащи, чтобы переместить. Нажми, чтобы свернуть.</string><string name="cfg_delete_hint">Удалить последнюю пару из набора</string><string name="tab_skins">Скины</string><string name="tab_visuals">Визуал</string><string name="tab_camera">Камера</string><string name="skins_title">Замена скинов</string><string name="skins_hint">В матче меняется оружие от первого лица. Скин в инвентаре не нужен.</string><string name="source_skin">Оружие в руках</string><string name="target_skin">Заменить на</string><string name="visuals_title">Визуальные функции</string><string name="visuals_hint">Включай нужные функции после входа в матч.</string><string name="boxes_hint">Рамки вокруг противников. Рядом полоса HP и дистанция в метрах.</string><string name="skeleton_hint">Линии по костям модели.</string><string name="chams_hint">Прозрачная зелёная подсветка модели игрока со светящимся контуром.</string><string name="camera_title">Оружие в кадре</string><string name="fov_control">Поле зрения оружия</string><string name="camera_control">Выбор камеры</string><string name="vm_safe_hint">Удержание запускает диагностику камер с инъекцией без хука. Защиту от бана это не даёт.</string><string name="status_label">Состояние</string><string name="brand_name">ANODIZE</string><string name="launcher_label">ИГРОВАЯ ПАНЕЛЬ</string><string name="launcher_description">Внешний вид и настройки\nв одном меню.</string><string name="launcher_features">01   Скины и сохранённые наборы\n02   Боксы, скелеты и чамсы\n03   Поле зрения оружия</string><string name="open_menu">Открыть меню</string><string name="launcher_status">Standoff 2 · 0.39.2\nДля запуска нужен root и доступ поверх приложений.</string><string name="root_check">Проверяю root…</string><string name="root_denied">Root недоступен. Разреши доступ в менеджере root и повтори.</string><string name="overlay_needed">Разреши отображение поверх приложений.</string><string name="menu_started">Меню открыто</string><string name="close_symbol" translatable="false">×</string><string name="menu_open_hint">Открыть меню. Перетащи, чтобы переместить.</string><string name="tab_aim">Аим</string><string name="aim_title">Плавное наведение</string><string name="aim_enable">Включить аим</string><string name="aim_hint">Наведение в выбранную часть тела. Только живые противники, отмеченные игрой как видимые. Стрельба остаётся ручной.</string><string name="aim_bone">Точка наведения</string><string-array name="aim_bones">
+        <item>Head · голова</item>
+        <item>Neck · шея</item>
+        <item>Body · корпус</item>
+        <item>Leg · нога</item>
+    </string-array><string name="aim_random">Рандомайзер точки наведения</string><string name="aim_random_hint">Случайная кость при захвате цели. Точка удерживается до потери цели.</string><string name="spray_enable">Контроль спрея</string><string name="spray_strength">Сила компенсации</string><string name="spray_strength_value">Компенсация отдачи · %1$d%%</string><string formatted="false" name="spray_hint">Работает отдельно от аима. 0% — исходная отдача, 100% — полная компенсация множителей. При отключении настройки оружия восстанавливаются.</string><string name="aim_radius">Угол захвата</string><string name="aim_smooth">Плавность</string><string name="aim_radius_value">Угол захвата · %1$d°</string><string name="aim_smooth_value">Плавность · %1$d мс</string><string name="aim_smooth_hint">Больше значение — медленнее доведение. Текущая цель удерживается, пока остаётся в области захвата.</string><string name="esp_tracers">Трейсеры</string><string name="tracers_hint">Линии от низа экрана к каждому противнику.</string><string name="steps_hint">Круг под игроком, когда он бежит и шумит шагами.</string><string name="esp_steps">Шаги</string></file><file path="C:\my projects\anodize\app\src\main\res\values\styles.xml" qualifiers=""><style name="Theme.GaldaChanger" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorPrimaryVariant">@color/surface</item>
+        <item name="colorOnPrimary">@color/background</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style><style name="PanelText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">sans</item>
+    </style><style name="PanelNote" parent="PanelText">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:lineSpacingExtra">3dp</item>
+    </style><style name="PanelHeading" parent="PanelText">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">19sp</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:layout_marginBottom">6dp</item>
+    </style><style name="PanelButton" parent="Widget.AppCompat.Button.Borderless">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:background">@drawable/control_background</item>
+        <item name="android:textColor">@color/control_text</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:letterSpacing">0.02</item>
+        <item name="android:stateListAnimator">@animator/press_scale</item>
+    </style><style name="PanelPrimary" parent="PanelButton">
+        <item name="android:backgroundTint">@color/accent</item>
+        <item name="android:textColor">@color/background</item>
+    </style><style name="PanelCheck">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:buttonTint">@color/toggle_tint</item>
+        <item name="android:paddingEnd">8dp</item>
+    </style><style name="PanelSpinner">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:backgroundTint">@color/text_secondary</item>
+        <item name="android:popupBackground">@color/surface_raised</item>
+    </style></file><file name="press_scale" path="C:\my projects\anodize\app\src\main\res\animator\press_scale.xml" qualifiers="" type="animator"/></source></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\my projects\anodize\app\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug" generated-set="debug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\my projects\anodize\app\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\my projects\anodize\app\build\generated\res\resValues\debug"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="C:\my projects\anodize\app\build\generated\res\resValues\debug"/></dataSet><mergedItems/></merger>

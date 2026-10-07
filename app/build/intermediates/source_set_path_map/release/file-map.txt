@@ -1,0 +1,31 @@
+com.theone.galdachanger.app-lifecycle-livedata-core-2.5.1-0 C:\Users\maxam\.gradle\caches\8.11.1\transforms\07ae894cbe7448a3b5144c3e78089185\transformed\lifecycle-livedata-core-2.5.1\res
+com.theone.galdachanger.app-activity-1.6.0-1 C:\Users\maxam\.gradle\caches\8.11.1\transforms\0cb78a6d2526ef69ae1c5dd3015bdfc9\transformed\activity-1.6.0\res
+com.theone.galdachanger.app-annotation-experimental-1.3.0-2 C:\Users\maxam\.gradle\caches\8.11.1\transforms\2b2d57585d46c449b04282e09fcdedbb\transformed\annotation-experimental-1.3.0\res
+com.theone.galdachanger.app-appcompat-1.6.1-3 C:\Users\maxam\.gradle\caches\8.11.1\transforms\2c7393e416fe5988c31c7bf0fc9460c3\transformed\appcompat-1.6.1\res
+com.theone.galdachanger.app-material-1.9.0-4 C:\Users\maxam\.gradle\caches\8.11.1\transforms\3b001fea316f61030891daf1554376d6\transformed\material-1.9.0\res
+com.theone.galdachanger.app-emoji2-1.2.0-5 C:\Users\maxam\.gradle\caches\8.11.1\transforms\3b13c6128c9832a77dda0487ec1fcdfd\transformed\emoji2-1.2.0\res
+com.theone.galdachanger.app-cardview-1.0.0-6 C:\Users\maxam\.gradle\caches\8.11.1\transforms\4aa5dca8a6811797e2a358052822c751\transformed\cardview-1.0.0\res
+com.theone.galdachanger.app-emoji2-views-helper-1.2.0-7 C:\Users\maxam\.gradle\caches\8.11.1\transforms\4d965add699f35eebdf3516375528913\transformed\emoji2-views-helper-1.2.0\res
+com.theone.galdachanger.app-core-1.9.0-8 C:\Users\maxam\.gradle\caches\8.11.1\transforms\64ae6210e23a9f17fd4b8c18f641204c\transformed\core-1.9.0\res
+com.theone.galdachanger.app-lifecycle-runtime-2.5.1-9 C:\Users\maxam\.gradle\caches\8.11.1\transforms\6514989a3adfbac10bd4b5a671323ab2\transformed\lifecycle-runtime-2.5.1\res
+com.theone.galdachanger.app-lifecycle-viewmodel-savedstate-2.5.1-10 C:\Users\maxam\.gradle\caches\8.11.1\transforms\8429945cf47fce37ed9410a48fec19a9\transformed\lifecycle-viewmodel-savedstate-2.5.1\res
+com.theone.galdachanger.app-fragment-1.3.6-11 C:\Users\maxam\.gradle\caches\8.11.1\transforms\91ff9f3961a25e161346d1ca6014b722\transformed\fragment-1.3.6\res
+com.theone.galdachanger.app-startup-runtime-1.1.1-12 C:\Users\maxam\.gradle\caches\8.11.1\transforms\9ada22b59bca8c63425dd2ec97113847\transformed\startup-runtime-1.1.1\res
+com.theone.galdachanger.app-lifecycle-viewmodel-2.5.1-13 C:\Users\maxam\.gradle\caches\8.11.1\transforms\a9026f362ef1ceb5b6bde83dda29c27f\transformed\lifecycle-viewmodel-2.5.1\res
+com.theone.galdachanger.app-lifecycle-process-2.4.1-14 C:\Users\maxam\.gradle\caches\8.11.1\transforms\b2160b22b1eeda2811a8ec44def1fcc0\transformed\lifecycle-process-2.4.1\res
+com.theone.galdachanger.app-transition-1.2.0-15 C:\Users\maxam\.gradle\caches\8.11.1\transforms\bab99ab22b5c24199dbc493b2b9b1b30\transformed\transition-1.2.0\res
+com.theone.galdachanger.app-viewpager2-1.0.0-16 C:\Users\maxam\.gradle\caches\8.11.1\transforms\c452f8dd2f3f751412d02ea9c34c9ab2\transformed\viewpager2-1.0.0\res
+com.theone.galdachanger.app-drawerlayout-1.1.1-17 C:\Users\maxam\.gradle\caches\8.11.1\transforms\ca5784e9a42ce83e59e829443194c19e\transformed\drawerlayout-1.1.1\res
+com.theone.galdachanger.app-appcompat-resources-1.6.1-18 C:\Users\maxam\.gradle\caches\8.11.1\transforms\d091c8d30e129a4585ce85a132f0217c\transformed\appcompat-resources-1.6.1\res
+com.theone.galdachanger.app-savedstate-1.2.0-19 C:\Users\maxam\.gradle\caches\8.11.1\transforms\d48620f744041e0a552a8b1dc2ec9c23\transformed\savedstate-1.2.0\res
+com.theone.galdachanger.app-constraintlayout-2.1.4-20 C:\Users\maxam\.gradle\caches\8.11.1\transforms\dd7503210397c0a1d382331df77b8cb9\transformed\constraintlayout-2.1.4\res
+com.theone.galdachanger.app-coordinatorlayout-1.1.0-21 C:\Users\maxam\.gradle\caches\8.11.1\transforms\e69f6e5031ba53758e92486f2bcded7a\transformed\coordinatorlayout-1.1.0\res
+com.theone.galdachanger.app-core-ktx-1.9.0-22 C:\Users\maxam\.gradle\caches\8.11.1\transforms\ec20f22b09251ed8a00b4df86cab94e0\transformed\core-ktx-1.9.0\res
+com.theone.galdachanger.app-recyclerview-1.1.0-23 C:\Users\maxam\.gradle\caches\8.11.1\transforms\f2e9270db1bccc48727110897b65d30a\transformed\recyclerview-1.1.0\res
+com.theone.galdachanger.app-pngs-24 C:\my projects\anodize\app\build\generated\res\pngs\release
+com.theone.galdachanger.app-resValues-25 C:\my projects\anodize\app\build\generated\res\resValues\release
+com.theone.galdachanger.app-packageReleaseResources-26 C:\my projects\anodize\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.theone.galdachanger.app-packageReleaseResources-27 C:\my projects\anodize\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.theone.galdachanger.app-merged_res-28 C:\my projects\anodize\app\build\intermediates\merged_res\release
+com.theone.galdachanger.app-main-29 C:\my projects\anodize\app\src\main\res
+com.theone.galdachanger.app-release-30 C:\my projects\anodize\app\src\release\res

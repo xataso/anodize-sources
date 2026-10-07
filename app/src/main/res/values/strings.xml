@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AnodizeDLC</string>
+    <string name="title_open">ANODIZE  −</string>
+    <string name="title_closed">ANODIZE  +</string>
+    <string name="notif_text">меню поверх игры</string>
+    <string name="notif_channel">Движок скинов</string>
+    <string name="apply">Сменить скин</string>
+    <string name="stop">СТОП</string>
+    <string name="close">Закрыть меню</string>
+    <string name="strict_pattern">Точный поиск</string>
+    <string name="status_idle">Выбери свой скин и скин для замены.</string>
+    <string name="search_hint">поиск скина по названию</string>
+    <string name="equip_hint">открой лоадаут в игре и надень скин — его видишь только ты</string>
+    <string name="cfg_add">+ В набор</string>
+    <string name="cfg_run">Набор</string>
+    <string name="cfg_del">−1</string>
+    <string name="only_owned">Только проверенные скины</string>
+    <string name="esp_boxes">Боксы</string>
+    <string name="esp_skeleton">Скелеты</string>
+    <string name="esp_chams">Чамсы</string>
+    <string name="esp_tracers">Трейсеры</string>
+    <string name="esp_steps">Шаги</string>
+    <string name="gfx">Экспорт карт</string>
+    <string name="vm_fov">FOV оружия · %1$d°</string>
+    <string name="vm_x">X · вправо/влево · %1$+d см</string>
+    <string name="vm_y">Y · вверх/вниз · %1$+d см</string>
+    <string name="vm_z">Z · вперёд/назад · %1$+d см</string>
+    <string name="vm_x_control">Положение рук по горизонтали</string>
+    <string name="vm_y_control">Положение рук по вертикали</string>
+    <string name="vm_z_control">Расстояние до рук</string>
+    <string name="vm_cam_auto">Камера: авто</string>
+    <string name="vm_cam">Камера: %1$d</string>
+    <string name="vm_on">Применить FOV</string>
+    <string name="allow_fov_injection">Разрешить инъекцию FOV</string>
+    <string name="vm_off">Сбросить</string>
+    <string name="vm_hint">Чем больше FOV, тем меньше оружие на экране. Эта функция требует инъекции в игру.</string>
+    <string name="menu_drag_hint">Перетащи, чтобы переместить. Нажми, чтобы свернуть.</string>
+    <string name="cfg_delete_hint">Удалить последнюю пару из набора</string>
+    <string name="tab_skins">Скины</string>
+    <string name="tab_visuals">Визуал</string>
+    <string name="tab_camera">Камера</string>
+    <string name="skins_title">Замена скинов</string>
+    <string name="skins_hint">В матче меняется оружие от первого лица. Скин в инвентаре не нужен.</string>
+    <string name="source_skin">Оружие в руках</string>
+    <string name="target_skin">Заменить на</string>
+    <string name="visuals_title">Визуальные функции</string>
+    <string name="visuals_hint">Включай нужные функции после входа в матч.</string>
+    <string name="boxes_hint">Рамки вокруг противников. Рядом полоса HP и дистанция в метрах.</string>
+    <string name="skeleton_hint">Линии по костям модели.</string>
+    <string name="chams_hint">Прозрачная зелёная подсветка модели игрока со светящимся контуром.</string>
+    <string name="tracers_hint">Линии от низа экрана к каждому противнику.</string>
+    <string name="steps_hint">Круг под игроком, когда он бежит и шумит шагами.</string>
+    <string name="camera_title">Оружие в кадре</string>
+    <string name="fov_control">Поле зрения оружия</string>
+    <string name="camera_control">Выбор камеры</string>
+    <string name="vm_safe_hint">Удержание запускает диагностику камер с инъекцией без хука. Защиту от бана это не даёт.</string>
+    <string name="status_label">Состояние</string>
+    <string name="brand_name">ANODIZE</string>
+    <string name="launcher_label">ИГРОВАЯ ПАНЕЛЬ</string>
+    <string name="launcher_description">Внешний вид и настройки\nв одном меню.</string>
+    <string name="launcher_features">01   Скины и сохранённые наборы\n02   Боксы, скелеты и чамсы\n03   Поле зрения оружия</string>
+    <string name="open_menu">Открыть меню</string>
+    <string name="launcher_status">Standoff 2 · 0.39.2\nДля запуска нужен root и доступ поверх приложений.</string>
+    <string name="root_check">Проверяю root…</string>
+    <string name="root_denied">Root недоступен. Разреши доступ в менеджере root и повтори.</string>
+    <string name="overlay_needed">Разреши отображение поверх приложений.</string>
+    <string name="menu_started">Меню открыто</string>
+    <string name="close_symbol" translatable="false">×</string>
+    <string name="menu_open_hint">Открыть меню. Перетащи, чтобы переместить.</string>
+    <string name="tab_aim">Аим</string>
+    <string name="aim_title">Плавное наведение</string>
+    <string name="aim_enable">Включить аим</string>
+    <string name="aim_hint">Наведение в выбранную часть тела. Только живые противники, отмеченные игрой как видимые. Стрельба остаётся ручной.</string>
+    <string name="aim_bone">Точка наведения</string>
+    <string-array name="aim_bones">
+        <item>Head · голова</item>
+        <item>Neck · шея</item>
+        <item>Body · корпус</item>
+        <item>Leg · нога</item>
+    </string-array>
+    <string name="aim_random">Рандомайзер точки наведения</string>
+    <string name="aim_random_hint">Случайная кость при захвате цели. Точка удерживается до потери цели.</string>
+    <string name="spray_enable">Контроль спрея</string>
+    <string name="spray_strength">Сила компенсации</string>
+    <string name="spray_strength_value">Компенсация отдачи · %1$d%%</string>
+    <string name="spray_hint" formatted="false">Работает отдельно от аима. 0% — исходная отдача, 100% — полная компенсация множителей. При отключении настройки оружия восстанавливаются.</string>
+    <string name="aim_radius">Угол захвата</string>
+    <string name="aim_smooth">Плавность</string>
+    <string name="aim_radius_value">Угол захвата · %1$d°</string>
+    <string name="aim_smooth_value">Плавность · %1$d мс</string>
+    <string name="aim_smooth_hint">Больше значение — медленнее доведение. Текущая цель удерживается, пока остаётся в области захвата.</string>
+</resources>

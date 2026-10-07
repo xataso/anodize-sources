@@ -1,0 +1,10 @@
+<!-- Floating glass panel: translucent dark material, top-lit gradient, bright
+     hairline rim (light catching the edge), generous corner radius. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="270"
+        android:startColor="@color/panel_top"
+        android:endColor="@color/panel_bottom" />
+    <stroke android:width="1dp" android:color="@color/edge_light" />
+    <corners android:radius="20dp" />
+</shape>

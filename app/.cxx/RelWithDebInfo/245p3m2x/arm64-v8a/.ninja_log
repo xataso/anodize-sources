@@ -1,0 +1,79 @@
+# ninja log v5
+34	1274	8119430194216270	CMakeFiles/inj.dir/inj.cpp.o	c9b4cdb131173b7d
+1283	1661	8119430196942697	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libinj.so	4af1e7b2c01eec31
+23	1912	8119430200580162	CMakeFiles/esp.dir/esp.cpp.o	d7c3a6ab19449ab1
+12	1933	8119430200776183	CMakeFiles/viewmodel.dir/viewmodel.cpp.o	ca39d333a8aa5061
+1912	2072	8119430202060174	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libesp.so	e29eb766164938c9
+1938	2078	8119430202223706	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libviewmodel.so	7836bb202de5e3ed
+1	2112	8119430202564290	CMakeFiles/engine.dir/engine.cpp.o	7708bf5f68e9e7e5
+2112	2253	8119430203890655	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libengine.so	d33005ad6547a461
+8	1263	8119714687436419	CMakeFiles/viewmodel.dir/viewmodel.cpp.o	ca39d333a8aa5061
+1263	1408	8119714688917180	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libviewmodel.so	7836bb202de5e3ed
+4	1392	8119718802921348	CMakeFiles/viewmodel.dir/viewmodel.cpp.o	ca39d333a8aa5061
+1393	1543	8119718804428523	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libviewmodel.so	7836bb202de5e3ed
+42	1929	8119722087411745	CMakeFiles/esp.dir/esp.cpp.o	d7c3a6ab19449ab1
+14	2023	8119722088426703	CMakeFiles/viewmodel.dir/viewmodel.cpp.o	ca39d333a8aa5061
+1930	2164	8119722089697276	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libesp.so	e29eb766164938c9
+2023	2206	8119722090193918	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libviewmodel.so	7836bb202de5e3ed
+30	1839	8119735709281875	CMakeFiles/esp.dir/esp.cpp.o	d7c3a6ab19449ab1
+9	1866	8119735709604021	CMakeFiles/viewmodel.dir/viewmodel.cpp.o	ca39d333a8aa5061
+1866	2037	8119735711263894	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libviewmodel.so	7836bb202de5e3ed
+1839	2060	8119735711391496	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libesp.so	e29eb766164938c9
+16	1305	8119745421821434	CMakeFiles/esp.dir/esp.cpp.o	d7c3a6ab19449ab1
+5	1401	8119745422788941	CMakeFiles/viewmodel.dir/viewmodel.cpp.o	ca39d333a8aa5061
+1306	1471	8119745423380487	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libesp.so	e29eb766164938c9
+1402	1557	8119745424282372	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libviewmodel.so	7836bb202de5e3ed
+21	1751	8121089952769832	CMakeFiles/esp.dir/esp.cpp.o	d7c3a6ab19449ab1
+1752	2016	8121089955400122	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libesp.so	e29eb766164938c9
+34	1460	8121107584511357	CMakeFiles/esp.dir/esp.cpp.o	d7c3a6ab19449ab1
+21	1571	8121107585638272	CMakeFiles/viewmodel.dir/viewmodel.cpp.o	ca39d333a8aa5061
+1461	1811	8121107587761679	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libesp.so	e29eb766164938c9
+1572	1844	8121107588299125	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libviewmodel.so	7836bb202de5e3ed
+16	1390	8121140017447329	CMakeFiles/viewmodel.dir/viewmodel.cpp.o	ca39d333a8aa5061
+1390	1594	8121140019488894	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libviewmodel.so	7836bb202de5e3ed
+19	1445	8121359190771719	CMakeFiles/viewmodel.dir/viewmodel.cpp.o	ca39d333a8aa5061
+1445	1618	8121359192539603	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libviewmodel.so	7836bb202de5e3ed
+37	2600	8121763555966913	CMakeFiles/esp.dir/esp.cpp.o	d7c3a6ab19449ab1
+23	2709	8121763557197668	CMakeFiles/viewmodel.dir/viewmodel.cpp.o	ca39d333a8aa5061
+2601	2960	8121763559559869	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libesp.so	e29eb766164938c9
+2710	2980	8121763559850303	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libviewmodel.so	7836bb202de5e3ed
+7	2342	8121784332707576	CMakeFiles/esp.dir/esp.cpp.o	d7c3a6ab19449ab1
+2343	2816	8121784337439486	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libesp.so	e29eb766164938c9
+7	2251	8121801162517360	CMakeFiles/esp.dir/esp.cpp.o	d7c3a6ab19449ab1
+2253	2527	8121801165180713	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libesp.so	e29eb766164938c9
+29	2504	8122024153162638	CMakeFiles/esp.dir/esp.cpp.o	d7c3a6ab19449ab1
+2505	3081	8122024158863568	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libesp.so	e29eb766164938c9
+7	2196	8122027732784183	CMakeFiles/esp.dir/esp.cpp.o	d7c3a6ab19449ab1
+2197	2484	8122027735556027	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libesp.so	e29eb766164938c9
+61	3358	8122047442828893	CMakeFiles/esp.dir/esp.cpp.o	d7c3a6ab19449ab1
+28	3608	8122047445293852	CMakeFiles/viewmodel.dir/viewmodel.cpp.o	ca39d333a8aa5061
+3360	3794	8122047446963851	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libesp.so	e29eb766164938c9
+3609	3968	8122047448884784	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libviewmodel.so	7836bb202de5e3ed
+9	2341	8122051388977139	CMakeFiles/esp.dir/esp.cpp.o	d7c3a6ab19449ab1
+2342	2659	8122051392098356	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libesp.so	e29eb766164938c9
+6	1343	8122064725021222	CMakeFiles/viewmodel.dir/viewmodel.cpp.o	ca39d333a8aa5061
+1343	1522	8122064726801393	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libviewmodel.so	7836bb202de5e3ed
+5	1748	8122110915469082	CMakeFiles/viewmodel.dir/viewmodel.cpp.o	ca39d333a8aa5061
+1749	2043	8122110918403583	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libviewmodel.so	7836bb202de5e3ed
+4	1148	8122117529558929	CMakeFiles/viewmodel.dir/viewmodel.cpp.o	ca39d333a8aa5061
+1148	1328	8122117531395450	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libviewmodel.so	7836bb202de5e3ed
+4	1249	8122120625078822	CMakeFiles/viewmodel.dir/viewmodel.cpp.o	ca39d333a8aa5061
+1250	1406	8122120626641448	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libviewmodel.so	7836bb202de5e3ed
+4	1262	8122129431585805	CMakeFiles/viewmodel.dir/viewmodel.cpp.o	ca39d333a8aa5061
+1263	1414	8122129433136824	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libviewmodel.so	7836bb202de5e3ed
+4	1137	8122134766463903	CMakeFiles/viewmodel.dir/viewmodel.cpp.o	ca39d333a8aa5061
+1138	1288	8122134768021917	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libviewmodel.so	7836bb202de5e3ed
+3	1209	8122144174874308	CMakeFiles/viewmodel.dir/viewmodel.cpp.o	ca39d333a8aa5061
+1209	1376	8122144176608889	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libviewmodel.so	7836bb202de5e3ed
+4	1187	8122151591842469	CMakeFiles/viewmodel.dir/viewmodel.cpp.o	ca39d333a8aa5061
+1187	1362	8122151593558032	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libviewmodel.so	7836bb202de5e3ed
+6	2712	8122156794461999	CMakeFiles/viewmodel.dir/viewmodel.cpp.o	ca39d333a8aa5061
+2713	3010	8122156797550428	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libviewmodel.so	7836bb202de5e3ed
+8	2188	8122181440633219	CMakeFiles/esp.dir/esp.cpp.o	d7c3a6ab19449ab1
+2189	2471	8122181443403465	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libesp.so	e29eb766164938c9
+52	2900	8122201126687027	CMakeFiles/esp.dir/esp.cpp.o	d7c3a6ab19449ab1
+25	2935	8122201126926694	CMakeFiles/viewmodel.dir/viewmodel.cpp.o	ca39d333a8aa5061
+2936	3278	8122201130514695	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libviewmodel.so	7836bb202de5e3ed
+2901	3302	8122201130641506	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libesp.so	e29eb766164938c9
+22	1883	8125662666603587	CMakeFiles/esp.dir/esp.cpp.o	d7c3a6ab19449ab1
+1884	2200	8125662669681233	C:/my projects/anodize/app/build/intermediates/cxx/RelWithDebInfo/245p3m2x/obj/arm64-v8a/libesp.so	e29eb766164938c9

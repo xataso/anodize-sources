@@ -1,0 +1,20 @@
+<resources>
+    <!-- Apple-style dark material palette. Deep near-black base, mint accent,
+         high-contrast text. Panel/control fills carry alpha so the API-31+
+         background blur frosts the game behind them (glass). -->
+    <color name="background">#0B0E10</color>
+    <color name="surface">#161B1F</color>
+    <color name="surface_raised">#232B30</color>
+    <color name="border">#26FFFFFF</color>
+    <color name="accent">#A6E4CC</color>
+    <color name="text_primary">#F5F8F7</color>
+    <color name="text_secondary">#9AA7AD</color>
+
+    <!-- near-opaque panel (~95%) so text is always legible; the tiny transparency
+         + gradient just give a hint of depth. no window blur. -->
+    <color name="panel_top">#F22B353B</color>
+    <color name="panel_bottom">#F2161B1F</color>
+    <color name="edge_light">#33FFFFFF</color>
+    <color name="control_fill">#1FFFFFFF</color>
+    <color name="ripple_accent">#40A6E4CC</color>
+</resources>

@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "C:\\Users\\maxam\\.gradle\\daemon\\8.11.1\\com.theone.galdachanger.app-merged_res-28:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\maxam\\.gradle\\daemon\\8.11.1\\com.theone.galdachanger.app-main-30:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\maxam\\.gradle\\daemon\\8.11.1\\com.theone.galdachanger.app-merged_res-28:\\layout_overlay_menu.xml.flat",
+        "source": "C:\\Users\\maxam\\.gradle\\daemon\\8.11.1\\com.theone.galdachanger.app-main-30:\\layout\\overlay_menu.xml"
+    },
+    {
+        "merged": "com.theone.galdachanger.app-merged_res-28:/color_control_text.xml.flat",
+        "source": "com.theone.galdachanger.app-main-30:/color/control_text.xml"
+    },
+    {
+        "merged": "C:\\Users\\maxam\\.gradle\\daemon\\8.11.1\\com.theone.galdachanger.app-merged_res-28:\\color_toggle_tint.xml.flat",
+        "source": "C:\\Users\\maxam\\.gradle\\daemon\\8.11.1\\com.theone.galdachanger.app-main-30:\\color\\toggle_tint.xml"
+    },
+    {
+        "merged": "C:\\Users\\maxam\\.gradle\\daemon\\8.11.1\\com.theone.galdachanger.app-merged_res-28:\\drawable_control_background.xml.flat",
+        "source": "C:\\Users\\maxam\\.gradle\\daemon\\8.11.1\\com.theone.galdachanger.app-main-30:\\drawable\\control_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\maxam\\.gradle\\daemon\\8.11.1\\com.theone.galdachanger.app-merged_res-28:\\drawable_ic_menu_mark.xml.flat",
+        "source": "C:\\Users\\maxam\\.gradle\\daemon\\8.11.1\\com.theone.galdachanger.app-main-30:\\drawable\\ic_menu_mark.xml"
+    },
+    {
+        "merged": "C:\\Users\\maxam\\.gradle\\daemon\\8.11.1\\com.theone.galdachanger.app-merged_res-28:\\layout_spinner_item.xml.flat",
+        "source": "C:\\Users\\maxam\\.gradle\\daemon\\8.11.1\\com.theone.galdachanger.app-main-30:\\layout\\spinner_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\maxam\\.gradle\\daemon\\8.11.1\\com.theone.galdachanger.app-merged_res-28:\\color_control_text.xml.flat",
+        "source": "C:\\Users\\maxam\\.gradle\\daemon\\8.11.1\\com.theone.galdachanger.app-main-30:\\color\\control_text.xml"
+    },
+    {
+        "merged": "C:\\Users\\maxam\\.gradle\\daemon\\8.11.1\\com.theone.galdachanger.app-merged_res-28:\\drawable_ic_anodize.xml.flat",
+        "source": "C:\\Users\\maxam\\.gradle\\daemon\\8.11.1\\com.theone.galdachanger.app-main-30:\\drawable\\ic_anodize.xml"
+    },
+    {
+        "merged": "com.theone.galdachanger.app-merged_res-28:/color_toggle_tint.xml.flat",
+        "source": "com.theone.galdachanger.app-main-30:/color/toggle_tint.xml"
+    },
+    {
+        "merged": "com.theone.galdachanger.app-merged_res-28:/drawable_panel_background.xml.flat",
+        "source": "com.theone.galdachanger.app-main-30:/drawable/panel_background.xml"
+    },
+    {
+        "merged": "com.theone.galdachanger.app-merged_res-28:/animator_press_scale.xml.flat",
+        "source": "com.theone.galdachanger.app-main-30:/animator/press_scale.xml"
+    },
+    {
+        "merged": "C:\\Users\\maxam\\.gradle\\daemon\\8.11.1\\com.theone.galdachanger.app-merged_res-28:\\drawable_panel_background.xml.flat",
+        "source": "C:\\Users\\maxam\\.gradle\\daemon\\8.11.1\\com.theone.galdachanger.app-main-30:\\drawable\\panel_background.xml"
+    },
+    {
+        "merged": "com.theone.galdachanger.app-merged_res-28:/drawable_control_background.xml.flat",
+        "source": "com.theone.galdachanger.app-main-30:/drawable/control_background.xml"
+    }
+]

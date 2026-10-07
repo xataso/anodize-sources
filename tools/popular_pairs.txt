@@ -1,0 +1,23 @@
+# One line per swap: "<skin the account has> <skin it should render as>". Same weapon
+# on both sides - these rows carry textures and materials, never the model.
+#
+# The left column is Standoff2Collection, which is handed out by level progression, so
+# almost every account owns it. The right column is picked by the only signal the OBB
+# itself carries: nothing in the definitions holds a price or a rarity - SkinDefinition
+# is just `_id` and `_weaponId` - but a skin whose ContentMapping has a slot outside the
+# standard eight (Mask, GradientMask, N, S, Pattern, New3_D) needs a shader written for
+# it alone, and the game only pays for that on its top tier. Twilight, JadeStone,
+# Hologram, Genesis, Samurai and Mimicry all show up that way.
+#
+# Change any right-hand name and rerun - the tool checks both sides exist before it
+# touches anything.
+
+AKR_SteelGrip           AKR_Twilight        # +Mask, DivisionCollection
+AKR12_ColdHearted       AKR12_Mimicry       # +GradientMask, ChameleonCollection
+AWM_ColdBlooded         AWM_JadeStone       # +Mask, YearOfTheHorseCollection
+Deagle_Hunter           Deagle_Eclipse      # +Mask +N, DynastyCollection
+G22_SteelGrip           G22_Twilight        # +Mask, ValorCollection
+M16_Sharpshooter        M16_Raiva           # esports collection, no custom slot
+M4_FuriousSharpshooter  M4_Samurai          # +New3_D, FableCollection
+P90_Tester              P90_Hologram        # +AO +Mask, WinterTaleCollection
+USP_Hunter02            USP_Genesis         # +S, NamelessCollection

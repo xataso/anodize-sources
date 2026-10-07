@@ -1,0 +1,59 @@
+{
+  "buildFiles": [
+    "C:\\my projects\\anodize\\app\\src\\main\\cpp\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\maxam\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\my projects\\anodize\\app\\.cxx\\Debug\\1j3y4z6l\\arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\maxam\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\my projects\\anodize\\app\\.cxx\\Debug\\1j3y4z6l\\arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "engine::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "engine",
+      "output": "C:\\my projects\\anodize\\app\\build\\intermediates\\cxx\\Debug\\1j3y4z6l\\obj\\arm64-v8a\\libengine.so",
+      "runtimeFiles": []
+    },
+    "esp::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "esp",
+      "output": "C:\\my projects\\anodize\\app\\build\\intermediates\\cxx\\Debug\\1j3y4z6l\\obj\\arm64-v8a\\libesp.so",
+      "runtimeFiles": []
+    },
+    "inj::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "inj",
+      "output": "C:\\my projects\\anodize\\app\\build\\intermediates\\cxx\\Debug\\1j3y4z6l\\obj\\arm64-v8a\\libinj.so",
+      "runtimeFiles": []
+    },
+    "viewmodel::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "arm64-v8a",
+      "artifactName": "viewmodel",
+      "output": "C:\\my projects\\anodize\\app\\build\\intermediates\\cxx\\Debug\\1j3y4z6l\\obj\\arm64-v8a\\libviewmodel.so",
+      "runtimeFiles": []
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "C:\\Users\\maxam\\AppData\\Local\\Android\\Sdk\\ndk\\25.1.8937393\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang.exe",
+      "cppCompilerExecutable": "C:\\Users\\maxam\\AppData\\Local\\Android\\Sdk\\ndk\\25.1.8937393\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe"
+    }
+  },
+  "cFileExtensions": [],
+  "cppFileExtensions": [
+    "cpp"
+  ]
+}

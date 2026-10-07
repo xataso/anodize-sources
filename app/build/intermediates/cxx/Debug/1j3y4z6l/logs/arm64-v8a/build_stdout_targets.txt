@@ -1,0 +1,2 @@
+ninja: Entering directory `C:\my projects\anodize\app\.cxx\Debug\1j3y4z6l\arm64-v8a'
+ninja: no work to do.

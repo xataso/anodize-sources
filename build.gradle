@@ -1,0 +1,12 @@
+// Repositories live in settings.gradle only. The old allprojects { repositories }
+// block contradicted FAIL_ON_PROJECT_REPOS there, so the project could not even
+// finish configuring - every build died before it reached a single source file.
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.1.0'
+    }
+}

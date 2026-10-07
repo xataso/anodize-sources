@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /tmp/apkx)",
+      "Read(//c/tmp/apkx/**)",
+      "Bash(rm -rf ./*)",
+      "Bash(unzip -o -q \"C:/my projects/galdachanger/Anodize-viewmodel.apk\" \"lib/*\" -d /tmp/apkx)"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+C:/my projects/anodize/app/.cxx/RelWithDebInfo/245p3m2x/arm64-v8a/CMakeFiles/engine.dir
+C:/my projects/anodize/app/.cxx/RelWithDebInfo/245p3m2x/arm64-v8a/CMakeFiles/viewmodel.dir
+C:/my projects/anodize/app/.cxx/RelWithDebInfo/245p3m2x/arm64-v8a/CMakeFiles/inj.dir
+C:/my projects/anodize/app/.cxx/RelWithDebInfo/245p3m2x/arm64-v8a/CMakeFiles/esp.dir
+C:/my projects/anodize/app/.cxx/RelWithDebInfo/245p3m2x/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/my projects/anodize/app/.cxx/RelWithDebInfo/245p3m2x/arm64-v8a/CMakeFiles/rebuild_cache.dir

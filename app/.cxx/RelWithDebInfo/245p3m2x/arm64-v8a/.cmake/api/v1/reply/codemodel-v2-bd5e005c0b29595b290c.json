@@ -1,0 +1,87 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-RelWithDebInfo-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.6.0"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "RelWithDebInfo",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "galdachanger",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "engine::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-engine-RelWithDebInfo-cf97a1a9daae6bc50ec9.json",
+					"name" : "engine",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "esp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-esp-RelWithDebInfo-35f1f9e105d30b39f4fc.json",
+					"name" : "esp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "inj::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-inj-RelWithDebInfo-f337bd794f30ecde8035.json",
+					"name" : "inj",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "viewmodel::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-viewmodel-RelWithDebInfo-24881b94bba88cba780d.json",
+					"name" : "viewmodel",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/my projects/anodize/app/.cxx/RelWithDebInfo/245p3m2x/arm64-v8a",
+		"source" : "C:/my projects/anodize/app/src/main/cpp"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

@@ -1,0 +1,20 @@
+ninja: Entering directory `C:\my projects\anodize\app\.cxx\RelWithDebInfo\245p3m2x\arm64-v8a'
+[1/2] Building CXX object CMakeFiles/esp.dir/esp.cpp.o
+In file included from C:/my projects/anodize/app/src/main/cpp/esp.cpp:16:
+C:/my projects/anodize/app/src/main/cpp/chams_geometry.hpp:236:13: warning: unused function 'build' [-Wunused-function]
+static void build(const Pose (&pose)[BONE_COUNT], const float matrix[16], uint32_t flags, EspPlayer& out) {
+            ^
+C:/my projects/anodize/app/src/main/cpp/chams_geometry.hpp:253:13: warning: unused function 'fallback' [-Wunused-function]
+static void fallback(Vec3 feet, const float matrix[16], EspPlayer& out) {
+            ^
+C:/my projects/anodize/app/src/main/cpp/esp.cpp:345:27: warning: unused variable 'STEP_SAMPLE_MS' [-Wunused-const-variable]
+static constexpr uint64_t STEP_SAMPLE_MS=120, STEP_LINGER_MS=350;
+                          ^
+C:/my projects/anodize/app/src/main/cpp/esp.cpp:345:47: warning: unused variable 'STEP_LINGER_MS' [-Wunused-const-variable]
+static constexpr uint64_t STEP_SAMPLE_MS=120, STEP_LINGER_MS=350;
+                                              ^
+C:/my projects/anodize/app/src/main/cpp/esp.cpp:346:24: warning: unused variable 'STEP_SPEED' [-Wunused-const-variable]
+static constexpr float STEP_SPEED=1.3f; // m/s; below this a player is silent (idle/crouch-creep)
+                       ^
+5 warnings generated.
+[2/2] Linking CXX executable "C:\my projects\anodize\app\build\intermediates\cxx\RelWithDebInfo\245p3m2x\obj\arm64-v8a\libesp.so"

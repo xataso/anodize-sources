@@ -1,0 +1,1 @@
+C:\my projects\anodize\app\src\main\cpp\CMakeLists.txt
